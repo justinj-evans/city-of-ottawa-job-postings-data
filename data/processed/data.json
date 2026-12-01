@@ -731,12 +731,85 @@
           "."
         ]
       }
+    },
+    {
+      "title": "City Wide Allocations Clerk",
+      "organization": "City of Ottawa",
+      "job_url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-City-Wide-Allocations-Clerk-ON-Ottawa%2C-ON/1291812947/",
+      "requisition_id": "24058",
+      "department": "Rec, Cultural & Facility Services Dept.",
+      "service": "Community Rec, Culture & Sport Services",
+      "employment_type": "1 Full-time Permanent",
+      "work_hours": "35.00 /hours per week",
+      "affiliation": "CUPE 503 - In/Out/NS Sal & Wage",
+      "salary_information": "$59,153.64 - $69,209.14 annually (2024 rates of pay)",
+      "location": "Ben Franklin 101 Centrepointe",
+      "job_category": "Recreation, Cultural & Facility Services",
+      "application_close": "14/12/2026",
+      "sections": {
+        "JOB SUMMARY": [
+          "Parks, Recreation & Cultural Services is responsible for the day-to-day operation of facilities and service delivery for recreation venues and programs, parks & recreation policies, and programs for cultural services. Ensures the operations, processes and services are customer-centric and efficient. The units deliver community recreation programs through geographically aligned areas across the City, aquatic, sport and physical activity programming for all ages, as well as programming to address the needs of individuals with disabilities and population segments who may experience barriers to access recreation services.",
+          "You are part of a team responsible for providing optimum, barrier-free client service through a centralized one-stop approach. You provide a one-stop source for quality and accessible municipal services in response to the needs of the client. Service is provided in the most efficient and effective manner possible, with minimal referrals to other staff.",
+          "Services include, but are not limited to: casual ice, ball diamond, sports field, park, special events equipment contracts and payments, city merchandise/publications/brochures, employment opportunities, cash/receipt handling, contract tracking, and recreation program registrations, in addition to general reception and information services for the allocations unit and the city."
+        ],
+        "EDUCATION AND EXPERIENCE": [
+          "Completion of 1 year of post-secondary education, preferably related to recreation",
+          "Minimum of 3 years of directly related experience in a recreation environment providing service to the public by telephone, in person, in writing and electronically in a multi-service environment, of which at least 1 year must be delivering municipal services"
+        ],
+        "KNOWLEDGE": [
+          "Detailed knowledge of cash handling procedures, including the operation of the cash registers, balancing cash and preparation of daily deposits",
+          "Detailed knowledge of the City of Ottawa organizational structure, services, and location of services and personnel is essential",
+          "Detailed knowledge of all Allocations Centre products and services with demonstrated ability and superior skills to receive, fully process, deliver, sell and provide detailed information on the following:",
+          "Facility locations and amenities",
+          "Allocation and Pricing Policies and related procedures",
+          "Group interrelationships relative to facilities",
+          "City of Ottawa promotional items, including inventory monitoring, display and control",
+          "Recreation program registration",
+          "Facility bookings and ice rentals",
+          "Working knowledge in utilizing corporate software used in the Allocations Centre, including but not limited to CLASS",
+          "Must possess superior knowledge and ability to apply municipal by-laws, policies, procedures, delivery mechanisms, and computer programs related to products and services within the Allocations Unit",
+          "Knowledge of e-commerce and how the city web portal links to various applications"
+        ],
+        "COMPETENCIES, SKILLS AND ABILITIES": [
+          "Demonstrated ability and superior skills in the following areas are essential:",
+          "Customer service",
+          "Communicate effectively and tactfully, both orally and in writing",
+          "Ability to multi-task",
+          "Report, letter and memo writing using corporate standards",
+          "Read, interpret, understand and explain corporate policies and municipal by-laws",
+          "Strong data entry, retrieval and keyboard skills",
+          "Organization skills",
+          "Use and operate basic office and telecommunications equipment including fax machine, photocopier, computer, printer and e-mail",
+          "Demonstrated ability to make verbal presentations",
+          "Ability to deal with management and elected officials, as well as other external and internal",
+          "Ability to make sound independent decisions and exercise discretion in decision making",
+          "Strong inter personal and communication skills - face-to-face, by phone, electronically and in writing",
+          "Must be able to meet deadlines",
+          "Flexibility and adaptability",
+          "Strong service attitude",
+          "Professional telephone demeanour",
+          "Ability to work effectively in a team environment",
+          "Access to reliable transportation is desirable"
+        ],
+        "WHAT YOU NEED TO KNOW": [
+          "Language Requirement: Designated Day 1 Ready – immediate requirement for language proficiency: French: oral, reading, writing English: oral, reading, writing Candidates must meet language requirement for position upon hire.",
+          "Police Record Check: The successful candidate will be required to complete a Criminal Records and Judicial Matters Check (Level 2) with the Police Services detachment in their jurisdiction to the City of Ottawa’s satisfaction.",
+          "You may initially be paid 95% of your starting rate of pay, in accordance with the collective agreement.",
+          "Experience and formal training combined with demonstrated performance and ability may substitute for stipulated academic requirements.",
+          "Please save a copy of the job poster. Once the closing date has passed, it will no longer be available.",
+          "We wish to thank all applicants for their interest and effort in applying for this position. Only candidates selected for interviews will be contacted.",
+          "The City of Ottawa promotes the principles of diversity and inclusion and adheres to the tenets of the Canadian Human Rights Act and the Ontario Human Rights Code. We encourage applications from members of Indigenous, Black and other racialized communities, persons with disabilities, women and non-binary persons, persons of all ethnic origins, religions, sexual orientations, classes, gender identities and expressions. Candidates are encouraged to self-identify as a member of one or more designated employment equity groups in the self-identification questionnaire.",
+          "The City of Ottawa provides accommodation to applicants during all parts of the hiring process, upon request. If contacted to proceed to the selection process, please advise us if you require any accommodation.",
+          "Accessible formats and communication supports are available upon request. Please contact the Employee Service Centre at 613-580-2424 extension 12211 or via email at esc-cse@ottawa.ca .",
+          "."
+        ]
+      }
     }
   ],
   "metadata": {
     "source": "City of Ottawa",
-    "scraped_at": "2026-11-26T19:06:47Z",
-    "record_count": 11,
+    "scraped_at": "2026-12-01T20:24:54Z",
+    "record_count": 12,
     "schema_version": "1.0.0"
   }
 }
