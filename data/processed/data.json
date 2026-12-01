@@ -804,12 +804,71 @@
           "."
         ]
       }
+    },
+    {
+      "title": "Traffic Assessment Technologist",
+      "organization": "City of Ottawa",
+      "job_url": "https://jobs-emplois.ottawa.ca/city-jobs/job/Ottawa%2C-ON-Traffic-Assessment-Technologist-ON-Ottawa%2C-ON/1291811447/",
+      "requisition_id": "24055",
+      "department": "Public Works Dept.",
+      "service": "Traffic Services",
+      "employment_type": "1 Full-time Permanent; 1 Full-time Temporary - Up to 1 year",
+      "work_hours": "35.00 /hours per week",
+      "affiliation": "CUPE 503 - In/Out/NS Sal & Wage",
+      "salary_information": "$69,194.58 - $80,960.88 annually (2024 rates of pay)",
+      "location": "100 Constellation, Nepean",
+      "job_category": "Engineering",
+      "application_close": "14/12/2026",
+      "sections": {
+        "JOB SUMMARY": [
+          "Road Safety & Traffic Investigations is responsible for coordinating and directing traffic investigations, collecting, analyzing and processing traffic field data, and developing procedures to enhance safety for drivers and pedestrians through the continuous review of evolving traffic and collision patterns and the timely revision of speed limits and upgraded traffic control devices. The unit manages the implementation, monitoring, assessment, refinement and development of installation criteria for traffic control devices and safety initiatives such as the Community Safety Zone Program and Adult Crossing Guard Program to maximize their effectiveness, and is responsible for the investigation of fatal collisions to determine the role of the road and its infrastructure in the cause or severity of those collisions.",
+          "You are responsible to ensure the safe and efficient traffic flow in the city by reviewing and responding to inquiries from the public related to traffic concerns on the city’s roads. You collect data and information required for each inquiry, fulfill the role of the city’s “centre of expertise” for reviewing, analyzing and recommending the installation of the appropriate traffic control measures to alleviate the inquiries, and operate a microcomputer to process, retrieve, analyze and convey information for each inquiry. You also ensure traffic control measures are installed correctly on the city’s streets, represent the branch from a traffic operations perspective for specific traffic studies and projects, and assist in preparing/amending policies related to the installation of traffic control measures and/or participate in special study assignments. In addition, you review, analyze and recommend conditions of approval for new subdivisions and site plan applications, and research and prepare major reports and presentations, written correspondence and reports to committee, council and the general public, related to traffic operations."
+        ],
+        "EDUCATION AND EXPERIENCE": [
+          "Completion of 3 year community college diploma in Transportation Engineering Technology or Civil Engineering Technology",
+          "Minimum of 5 years of experience in traffic investigations, traffic operations or an equivalent transportation-related field"
+        ],
+        "KNOWLEDGE": [
+          "Data collection, statistical analysis, and operational problem investigation techniques",
+          "Fundamentals of traffic engineering",
+          "Road network throughout the City of Ottawa",
+          "Database management techniques",
+          "Ontario Highway Traffic Act and Traffic Manual, city’s Traffic and Parking By-law",
+          "Departmental policies and procedures",
+          "Various computer applications – TSIPS, RTS, WORD, EXCEL, MAP, SAS",
+          "Industry-related analysis tools – Canadian Capacity Guide",
+          "Knowledge of applicable health and safety legislation, including the rights and duties of workers."
+        ],
+        "COMPETENCIES, SKILLS AND ABILITIES": [
+          "Ability to analyze/summarize survey data in an organized, clear, and concise manner",
+          "Ability to communicate (oral and written) and deal effectively with work-related contact",
+          "Discuss and liaise with persons in government, private sector and the general public",
+          "Work individually and follow instructions with minimum supervision",
+          "Supervise summer students, as required",
+          "Write legibly, prepare exhibits and produce scale/engineering drawings",
+          "Strong interpersonal and negotiation skills are a requirement",
+          "Ability to work in a team environment",
+          "Work overtime, including occasional weekends, as required"
+        ],
+        "WHAT YOU NEED TO KNOW": [
+          "Language Requirement: English oral, reading, writing",
+          "Driver’s License Requirement: A valid Ontario unrestricted G class driver’s license (or provincial equivalent) with no more than 6 demerit points accumulated. This position requires the successful candidate to use their own transportation.",
+          "You may initially be paid 95% of your starting rate of pay, in accordance with the collective agreement.",
+          "Experience and formal training combined with demonstrated performance and ability may substitute for stipulated academic requirements.",
+          "Please save a copy of the job poster. Once the closing date has passed, it will no longer be available.",
+          "We wish to thank all applicants for their interest and effort in applying for this position. Only candidates selected for interviews will be contacted.",
+          "The City of Ottawa promotes the principles of diversity and inclusion and adheres to the tenets of the Canadian Human Rights Act and the Ontario Human Rights Code. We encourage applications from members of Indigenous, Black and other racialized communities, persons with disabilities, women and non-binary persons, persons of all ethnic origins, religions, sexual orientations, classes, gender identities and expressions. Candidates are encouraged to self-identify as a member of one or more designated employment equity groups in the self-identification questionnaire.",
+          "The City of Ottawa provides accommodation to applicants during all parts of the hiring process, upon request. If contacted to proceed to the selection process, please advise us if you require any accommodation.",
+          "Accessible formats and communication supports are available upon request. Please contact the Employee Service Centre at 613-580-2424 extension 12211 or via email at esc-cse@ottawa.ca .",
+          "."
+        ]
+      }
     }
   ],
   "metadata": {
     "source": "City of Ottawa",
-    "scraped_at": "2026-12-01T20:24:54Z",
-    "record_count": 12,
+    "scraped_at": "2026-12-01T20:33:18Z",
+    "record_count": 13,
     "schema_version": "1.0.0"
   }
 }
