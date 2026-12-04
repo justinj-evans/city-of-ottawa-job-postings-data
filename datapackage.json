@@ -154,7 +154,8 @@
             }
           }
         ]
-      }
+      },
+      "hash": "sha256:058915e292a13ff134676efaff4425d5f34832d4c93730566ca913f403486414"
     },
     {
       "name": "raw_html_postings",
@@ -165,5 +166,7 @@
       "mediatype": "application/gzip",
       "encoding": "utf-8"
     }
-  ]
+  ],
+  "record_count": 86,
+  "last_updated": "2026-12-04T00:43:40+00:00"
 }
