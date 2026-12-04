@@ -1,0 +1,169 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "city-of-ottawa-job-postings-data",
+  "title": "City of Ottawa Job Postings",
+  "description": "Job postings scraped from the City of Ottawa jobs site (jobs-emplois.ottawa.ca). The processed dataset holds one record per posting with its listing metadata (department, salary, closing date, etc.) and the full posting text split into named sections, plus the raw HTML snapshot of each posting page.",
+  "keywords": [
+    "Ottawa",
+    "jobs",
+    "employment",
+    "municipal government",
+    "job postings"
+  ],
+  "licenses": [
+    {
+      "name": "MIT",
+      "path": "LICENSE",
+      "title": "MIT License"
+    }
+  ],
+  "sources": [
+    {
+      "title": "City of Ottawa jobs site",
+      "path": "https://jobs-emplois.ottawa.ca/"
+    }
+  ],
+  "version": "1.0.0",
+  "resources": [
+    {
+      "name": "job_postings",
+      "title": "Job postings (processed)",
+      "description": "Structured job postings. The file is a JSON object with two keys: 'job_postings', an array of posting records as described by the schema below, and 'metadata', an object with scrape provenance (source, scraped_at, record_count, schema_version, last_date_scraped).",
+      "path": "data/processed/data.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 505304,
+      "schema": {
+        "primaryKey": [
+          "requisition_id"
+        ],
+        "fields": [
+          {
+            "name": "requisition_id",
+            "type": "string",
+            "title": "Requisition ID",
+            "description": "Unique requisition number assigned to the posting by the City of Ottawa, digits only. Also the file name of the posting's raw HTML snapshot (data/html/<requisition_id>.gz).",
+            "constraints": {
+              "required": true,
+              "unique": true,
+              "pattern": "^[0-9]+$"
+            }
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "title": "Job title",
+            "description": "Title of the position as shown on the posting.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "organization",
+            "type": "string",
+            "title": "Organization",
+            "description": "Hiring organization (City of Ottawa).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "job_url",
+            "type": "string",
+            "format": "uri",
+            "title": "Posting URL",
+            "description": "Canonical URL of the posting on the City of Ottawa jobs site.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "department",
+            "type": "string",
+            "title": "Department",
+            "description": "City department offering the position, e.g. 'Public Works Dept.'."
+          },
+          {
+            "name": "service",
+            "type": "string",
+            "title": "Service",
+            "description": "Service area within the department, e.g. 'Solid Waste Services'."
+          },
+          {
+            "name": "employment_type",
+            "type": "string",
+            "title": "Employment type",
+            "description": "Employment type as printed on the posting, e.g. 'Multiple Casual Positions'."
+          },
+          {
+            "name": "affiliation",
+            "type": "string",
+            "title": "Affiliation",
+            "description": "Union affiliation / bargaining unit, e.g. 'CUPE 503 - In/Out/NS Sal & Wage'."
+          },
+          {
+            "name": "salary_information",
+            "type": "string",
+            "title": "Salary information",
+            "description": "Salary range and basis exactly as printed on the posting, e.g. '$26.982 - $31.566 per hour (2024 rates of pay)'."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "title": "Location",
+            "description": "Work location or address as printed on the posting."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "title": "City",
+            "description": "City field shown on some postings; most postings give the location only."
+          },
+          {
+            "name": "job_category",
+            "type": "string",
+            "title": "Job category",
+            "description": "Job category on the source site, e.g. 'Labourer Jobs'."
+          },
+          {
+            "name": "work_hours",
+            "type": "string",
+            "title": "Work hours",
+            "description": "Work hours description as printed on the posting, when given."
+          },
+          {
+            "name": "application_close",
+            "type": "string",
+            "title": "Application close date",
+            "description": "Application closing date as printed on the posting, in DD/MM/YYYY format. Known data-quality note: one current record carries extra text after the date, copied from the source page."
+          },
+          {
+            "name": "date_scraped",
+            "type": "datetime",
+            "title": "Date scraped",
+            "description": "When this posting was scraped, as an ISO 8601 UTC timestamp, e.g. '2026-12-02T19:19:35Z'."
+          },
+          {
+            "name": "sections",
+            "type": "object",
+            "title": "Posting sections",
+            "description": "Full posting text split into sections: an object mapping each section heading to an array of paragraph strings. Standard headings are 'JOB SUMMARY', 'EDUCATION AND EXPERIENCE', 'KNOWLEDGE', 'COMPETENCIES, SKILLS AND ABILITIES' and 'WHAT YOU NEED TO KNOW'; a few postings use additional headings such as 'CERTIFICATIONS / LICENCES'.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "raw_html_postings",
+      "title": "Raw posting HTML snapshots",
+      "description": "The raw HTML of each posting page exactly as scraped, gzip-compressed, one file per posting under data/html/ and named by requisition ID (data/html/<requisition_id>.gz). These are the source pages the processed dataset was extracted from. 83 files.",
+      "path": "data/html/",
+      "format": "gzip",
+      "mediatype": "application/gzip",
+      "encoding": "utf-8"
+    }
+  ]
+}
