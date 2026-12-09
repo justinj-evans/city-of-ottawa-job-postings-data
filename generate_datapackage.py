@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate datapackage.json as a build artifact of each scrape.
 
-Usage (from the repo root, justinj-evans/city-of-ottawa-job-postings-data):
+Usage (from the repo root, city-of-ottawa-job-postings-data):
     python3 generate_datapackage.py [--expand-html] [--check]
 
 What it does
@@ -14,8 +14,7 @@ What it does
     * dataset record count / scraped_at, when those keys exist in the
       template or in data.json's own metadata block
     * raw_html_postings resource: by default keeps the single directory
-      pointer "data/html/" (Justin's requested form, PR #2 review
-      2026-12-03). With --expand-html it instead writes the sorted
+      pointer "data/html/" (With --expand-html it instead writes the sorted
       explicit list of data/html/*.gz paths -- the Frictionless
       multipart form, which is the only form the validator can read
       as data. No glob is ever written: globs are generation-side only.
