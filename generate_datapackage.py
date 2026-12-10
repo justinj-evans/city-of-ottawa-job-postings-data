@@ -18,6 +18,7 @@ What it does
       explicit list of data/html/*.gz paths -- the Frictionless
       multipart form, which is the only form the validator can read
       as data. No glob is ever written: globs are generation-side only.
+      
 - Sanity-checks the data before writing: requisition_id unique and
   digits-only across all records; warns (does not fail) on the known
   application_close anomaly -- extra text after the DD/MM/YYYY date,
