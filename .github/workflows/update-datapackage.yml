@@ -2,7 +2,7 @@ name: Update datapackage.json
 
 on:
   push:
-    branches: [main]
+    branches: [main,"feature-*"]
     paths:
       - 'data/**'
   workflow_dispatch:
