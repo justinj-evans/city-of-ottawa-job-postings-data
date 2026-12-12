@@ -12,7 +12,8 @@ The dataset is provided as raw JSON so it can be consumed directly without downl
 
 | File | Description |
 |-------|-------------|
-| data/data.json | Job posting dataset |
+| data/processed/data.json | Job posting dataset |
+| data/html/ | Raw HTML snapshots of the scraped posting pages (gzip-compressed, one file per requisition) |
 | datapackage.json | Frictionless Data Package metadata and resource definitions |
 
 
@@ -39,7 +40,7 @@ with urlopen(DATA_URL) as response:
 metadata = data["metadata"]
 jobs = data["job_postings"]
 
-print(f"Last updated: {metadata['scraped_at']}")
+print(f"Last updated: {metadata['last_date_scraped']}")
 print(f"Total postings: {metadata['record_count']}")
 
 ```
@@ -56,10 +57,34 @@ curl -L \
 ```
 </details>
 
+## Schema
+
+`data/processed/data.json` is a JSON object with two keys: `metadata` (source, scrape timestamps, record count, schema version) and `job_postings` (one record per posting). The full machine-readable schema, including field descriptions, is in [datapackage.json](datapackage.json).
+
+Each posting record can carry the fields below. `requisition_id` is the primary key and is unique per posting. Not every field is present in every record; fields the source posting does not provide are omitted.
+
+| Field | Description |
+|-------|-------------|
+| requisition_id | City of Ottawa requisition number, unique per posting |
+| title | Job title |
+| organization | Hiring organization |
+| job_url | Link to the posting on the City jobs site |
+| department | City department |
+| service | Branch or service within the department |
+| employment_type | Employment type as posted (e.g. full-time temporary) |
+| affiliation | Union or employee group affiliation |
+| salary_information | Salary range as posted |
+| location | Work location |
+| city | City |
+| job_category | Job category |
+| work_hours | Hours per week as posted |
+| application_close | Application closing date (DD/MM/YYYY) |
+| date_scraped | When this record was scraped (ISO 8601, UTC) |
+| sections | Posting body split into named sections (e.g. JOB SUMMARY, EDUCATION AND EXPERIENCE, KNOWLEDGE, COMPETENCIES, SKILLS AND ABILITIES, WHAT YOU NEED TO KNOW); each section is a list of paragraphs |
 
 ## Updates
 
-The repository is mainatained through an automated web-scraping workflow in the [city-of-ottawa-job-postings](https://github.com/justinj-evans/city-of-ottawa-job-postings) repository.
+The repository is maintained through an automated web-scraping workflow in the [city-of-ottawa-job-postings](https://github.com/justinj-evans/city-of-ottawa-job-postings) repository.
 
 - **Usage**: respects City of Ottawa webscraping usage [guidelines](https://ottawa.ca/robots.txt)
 - **Frequency**: weekly
@@ -75,5 +100,4 @@ If you have used the data and would like to link your repository, make a [pull r
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. The MIT License covers this repository (its structure, metadata, and tooling); the job posting content itself originates from the City of Ottawa and remains subject to the City's terms.
