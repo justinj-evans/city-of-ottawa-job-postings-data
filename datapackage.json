@@ -33,7 +33,7 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 676322,
+      "bytes": 683243,
       "schema": {
         "primaryKey": [
           "requisition_id"
@@ -155,7 +155,7 @@
           }
         ]
       },
-      "hash": "sha256:e41eb536d0bc8305f880823a76d335476c6665f1aeebe5ffdd5c463e38a0ecf2"
+      "hash": "sha256:c1578d01ee0a0a67c90f9364eb52c9f63b6832b40369e5f852bb503ee6c34597"
     },
     {
       "name": "raw_html_postings",
@@ -167,6 +167,6 @@
       "encoding": "utf-8"
     }
   ],
-  "record_count": 110,
+  "record_count": 111,
   "last_updated": "2026-12-02T19:12:15Z"
 }
